@@ -54,7 +54,7 @@
         castReceiverOptions.maxInactivity = 3600; // 1 hour
 
         // Handle custom messages for screen mirroring
-        context.addCustomMessageListener('urn:x-cast:com.xxx.screenmirroring', function(customEvent) {
+        context.addCustomMessageListener('urn:x-cast:com.xxx.mobilecast.tvmirroring', function(customEvent) {
             const data = customEvent.data;
 
             if (data.type === 'SCREEN_DATA') {

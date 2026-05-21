@@ -17,7 +17,7 @@
 
     function initYouTubeControls() {
         const context = cast.framework.CastReceiverContext.getInstance();
-        const NAMESPACE = 'urn:x-cast:com.xxx.screenmirroring';
+        const NAMESPACE = 'urn:x-cast:com.xxx.mobilecast.tvmirroring';
 
         console.log('[YT_CONTROL] Registering YT_COMMAND handler');
 
